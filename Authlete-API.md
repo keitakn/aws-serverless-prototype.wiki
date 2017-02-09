@@ -32,5 +32,24 @@ Cg==" \
 -d 'subject=ANY ID'
 ```
 
+※↓こちらはJSON形式で送信する例、こっちのほうが個人的には使いやすく感じる。
+
+```bash
+curl https://api.authlete.com/api/auth/token/create \
+-kv \
+-X POST \
+-H "Content-type: application/json" \
+-H "Authorization: Basic OTk5OTk5OTk5OTk5OTpYWFhYWC1ZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWS1aWlpaWlpaWlpa
+Cg==" \
+-d ' \
+{
+  "grantType": "AUTHORIZATION_CODE",
+  "clientId": YOUR CLIENTID,
+  "subject": ANY ID,
+  "scopes": ["openid", "email"]
+}
+'
+```
+
 ちなみに上記で呼び出しているAPIは任意のgrantTypeのアクセストークンを手っ取り早く発行出来るAPIです。
 検証時にアクセストークンをさくっと発行したい時に便利です。[こちら](https://www.authlete.com/documents/apis/reference#auth_token_create) に詳しく記載されています。
