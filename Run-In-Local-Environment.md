@@ -65,3 +65,29 @@ dynamodb.createTable(params, function(err, data) {
     else ppJson(data);
 });
 ```
+
+```
+var params = {
+    TableName: 'Resources',
+    KeySchema: [
+        {
+            AttributeName: 'id',
+            KeyType: 'HASH',
+        }
+    ],
+    AttributeDefinitions: [
+        {
+            AttributeName: 'id',
+            AttributeType: 'S',
+        }
+    ],
+    ProvisionedThroughput: {
+        ReadCapacityUnits: 1,
+        WriteCapacityUnits: 1,
+    }
+};
+dynamodb.createTable(params, function(err, data) {
+    if (err) ppJson(err);
+    else ppJson(data);
+});
+```
