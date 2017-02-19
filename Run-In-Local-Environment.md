@@ -16,7 +16,7 @@ http://192.168.33.60:9000/shell/
 
 ```
 var params = {
-    TableName: 'Clients',
+    TableName: 'dev_Clients',
     KeySchema: [
         {
             AttributeName: 'id',
@@ -42,7 +42,7 @@ dynamodb.createTable(params, function(err, data) {
 
 ```
 var params = {
-    TableName: 'Users',
+    TableName: 'dev_Users',
     KeySchema: [
         {
             AttributeName: 'id',
@@ -68,7 +68,7 @@ dynamodb.createTable(params, function(err, data) {
 
 ```
 var params = {
-    TableName: 'Resources',
+    TableName: 'dev_Resources',
     KeySchema: [
         {
             AttributeName: 'id',
