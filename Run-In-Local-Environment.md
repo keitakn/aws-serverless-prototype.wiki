@@ -16,32 +16,6 @@ http://192.168.33.60:9000/shell/
 
 ```
 var params = {
-    TableName: 'dev_Clients',
-    KeySchema: [
-        {
-            AttributeName: 'id',
-            KeyType: 'HASH',
-        }
-    ],
-    AttributeDefinitions: [
-        {
-            AttributeName: 'id',
-            AttributeType: 'N',
-        }
-    ],
-    ProvisionedThroughput: {
-        ReadCapacityUnits: 1,
-        WriteCapacityUnits: 1,
-    }
-};
-dynamodb.createTable(params, function(err, data) {
-    if (err) ppJson(err);
-    else ppJson(data);
-});
-```
-
-```
-var params = {
     TableName: 'dev_Users',
     KeySchema: [
         {
