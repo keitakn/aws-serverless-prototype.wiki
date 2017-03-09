@@ -45,7 +45,7 @@ curl -kv \
   "http_method": "GET",
   "resource_path": "clients",
   "name": "Find Client.",
-  "scopes": ["prototype_clients"]
+  "scopes": ["prototype_clients", "prototype_clients_find"]
 }
 ' \
 https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
@@ -87,7 +87,7 @@ curl -kv \
 https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
 ```
 
-例えば、 ```GET clients/{id}``` にアクセスを行う為には"prototype_clients" というスコープを保持したアクセストークンが必要です。
+例えば、 ```GET clients/{id}``` にアクセスを行う為には"prototype_clients" もしくは "prototype_clients_find" というスコープを保持したアクセストークンが必要です。
 
 ## 問題になりそうな点
 
