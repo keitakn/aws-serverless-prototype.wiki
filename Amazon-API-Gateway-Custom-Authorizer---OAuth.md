@@ -1,3 +1,15 @@
+## 試した事
+[こちら](https://www.authlete.com/documents/article/custom_authorizer) に載っている、Amazon API GatewayのCustom Authorizerを使い、OAuthのアクセストークンでAPIへのアクセスを認可する方法です。
+
+## 処理の流れ
+[こちら](https://www.authlete.com/documents/article/custom_authorizer) に記載してあります。
+
+サンプルコードに関しては[こちら](https://www.authlete.com/documents/article/custom_authorizer/example) を参考にしました。
+
+TypeScript用に書き方はかなり変わっていますが、基本的なロジックはAuthleteのコードを踏襲しています。
+
+[src/functions/auth.ts](https://github.com/keita-nishimoto/aws-serverless-prototype/blob/master/src/functions/auth.ts) のauthorizationがCustom Authorizerで呼ばれるlambda関数です。
+
 ## 実際にテストで登録したリソース
 
 - GET clients/{id}
