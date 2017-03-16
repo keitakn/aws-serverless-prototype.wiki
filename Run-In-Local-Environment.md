@@ -1,67 +1,29 @@
-## step1 change dir
+## step1 DynamoDBローカルをインストール
 
 ```
-cd ~/dynamodb/
+sls dynamodb install
 ```
 
-## step2 Start DynamoDB 
+※これは初回のみでOKです。ただし、node_modulesを削除してしまった場合は再度実行が必要になります。
+
+## step2 サーバの起動
 
 ```
-java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb -port 9000
+yarn run server
 ```
 
-## step3 create dynamodb table
+webpackによるbuildが実行されるので、しばらく時間が必要です。（"Webpack rebuilt" というメッセージが表示されたら準備完了です。）
 
-http://192.168.33.60:9000/shell/
+同時にDynamoDBも起動するので、下記のURLでコンソールにアクセス可能です。
 
-```
-var params = {
-    TableName: 'dev_Users',
-    KeySchema: [
-        {
-            AttributeName: 'id',
-            KeyType: 'HASH',
-        }
-    ],
-    AttributeDefinitions: [
-        {
-            AttributeName: 'id',
-            AttributeType: 'S',
-        }
-    ],
-    ProvisionedThroughput: {
-        ReadCapacityUnits: 1,
-        WriteCapacityUnits: 1,
-    }
-};
-dynamodb.createTable(params, function(err, data) {
-    if (err) ppJson(err);
-    else ppJson(data);
-});
-```
+http://192.168.33.60:8000/shell
+
+## step3 Migrationの実行
+
+通常、step2のサーバの起動と同時にMigrationの実行も行われますが稀に実行されない場合があります。
+
+その場合は下記のコマンドでMigrationを実行して下さい。
 
 ```
-var params = {
-    TableName: 'dev_Resources',
-    KeySchema: [
-        {
-            AttributeName: 'id',
-            KeyType: 'HASH',
-        }
-    ],
-    AttributeDefinitions: [
-        {
-            AttributeName: 'id',
-            AttributeType: 'S',
-        }
-    ],
-    ProvisionedThroughput: {
-        ReadCapacityUnits: 1,
-        WriteCapacityUnits: 1,
-    }
-};
-dynamodb.createTable(params, function(err, data) {
-    if (err) ppJson(err);
-    else ppJson(data);
-});
+yarn run migrate
 ```
