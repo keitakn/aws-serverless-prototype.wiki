@@ -14,11 +14,17 @@ yarn run server
 
 webpackによるbuildが実行されるので、しばらく時間が必要です。（"Webpack rebuilt" というメッセージが表示されたら準備完了です。）
 
-同時にDynamoDBも起動するので、下記のURLでコンソールにアクセス可能です。
+## step3 Dynamodbの起動
+
+```
+yarn run dynamodb
+```
+
+下記のURLでコンソールにアクセス可能です。
 
 http://192.168.33.60:8000/shell
 
-## step3 Migrationの実行
+## step4 Migrationの実行
 
 下記のコマンドでMigrationを実行して下さい。
 
@@ -28,4 +34,4 @@ yarn run migrate
 
 DynamoDBローカルは、メモリ上にデータを格納する設定にしてあるので、サーバを起動する度にテーブルを含めた全てのデータが削除されます。
 
-よってMigrationはサーバの起動毎に必要となります。
+よってMigrationはDBの起動毎に必要となります。
