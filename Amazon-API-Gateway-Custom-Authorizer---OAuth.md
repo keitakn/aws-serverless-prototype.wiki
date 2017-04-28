@@ -99,3 +99,5 @@ https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
 スコープ設計に関しては、非公開情報を扱うAPIのみに絞る等の工夫が必要そうです。
 
 性能面に関しては、API GatewayはIAMポリシーをcacheする仕組み（確か最大で3600秒）があるので、それを利用してアクセス数を減らすアプローチが考えられます。
+
+また [新機能 – TTL（Time to Live）機能を利用したDynamoDBアイテムの管理について](https://aws.amazon.com/jp/blogs/news/new-manage-dynamodb-items-using-time-to-live-ttl/) がリリースされたので、アクセストークンをDynamoDBにcacheしておく事でAuthleteへのアクセスを減らすアプローチも考えられます。
