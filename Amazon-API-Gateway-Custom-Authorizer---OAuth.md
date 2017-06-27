@@ -48,7 +48,7 @@ curl -kv \
   "scopes": ["prototype_clients", "prototype_clients_find"]
 }
 ' \
-https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
+https://XXXX.execute-api.us-east-1.amazonaws.com/dev/resources
 ```
 
 - GET users/{id}
@@ -66,7 +66,7 @@ curl -kv \
   "scopes": ["prototype_users"]
 }
 ' \
-https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
+https://XXXX.execute-api.us-east-1.amazonaws.com/dev/resources
 ```
 
 -POST users
@@ -84,7 +84,7 @@ curl -kv \
   "scopes": ["prototype_users"]
 }
 ' \
-https://XXXX.execute-api.ap-northeast-1.amazonaws.com/dev/resources
+https://XXXX.execute-api.us-east-1.amazonaws.com/dev/resources
 ```
 
 例えば、 ```GET clients/{id}``` にアクセスを行う為には"prototype_clients" もしくは "prototype_clients_find" というスコープを保持したアクセストークンが必要です。
