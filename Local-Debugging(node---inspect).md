@@ -14,6 +14,6 @@ Chromeを開いて、アドレスバーに下記を打ち込めばOK。
 
 chrome://inspect/127.0.0.1:9229#devices
 
-
+![node-debug1](https://user-images.githubusercontent.com/11032365/29569611-f8c03af8-878e-11e7-8332-cf91f1404484.png)
 
 
