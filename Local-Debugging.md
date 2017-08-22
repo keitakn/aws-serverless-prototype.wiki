@@ -1,5 +1,9 @@
 ## step1 DynamoDBの起動とMigrationを行う
-[こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Run-In-Local-Environment) に記載してある方法でdynamoDBを起動させMigrationを行っておく。
+dynamoDBを起動させMigrationを行っておく。
+
+`yarn run migrate` でMigrationが実行出来ます。
+
+※ `yarn run debug` で起動すれば基本的にdynamoDBも一緒に起動するハズですが、何故か起動しない事があるので、その場合は [こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Run-In-Local-Environment) に記載してある方法でdynamoDBを起動させて下さい。
 
 ## step2 serverless offline を `node --inspect` で起動させる
 
@@ -8,6 +12,10 @@ npm scriptsに下記のように書いておくと楽。
 ```
 node --inspect node_modules/.bin/serverless offline start
 ```
+
+本プロジェクトでは下記のコマンドでdebugモードで起動するようにしてあります。
+
+```yarn run debug```
 
 ## chromeのDebuggerToolを開く
 Chromeを開いて、アドレスバーに下記を打ち込めばOK。
