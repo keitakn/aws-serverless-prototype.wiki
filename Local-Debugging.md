@@ -23,4 +23,4 @@ Chromeを開いて、アドレスバーに下記を打ち込めばOK。
 ## 補足
 最初は `file://` に `node_modules/` のファイルしか表示されていないが一度でもrequestを送信すれば、他のファイルも出現する。
 
-`node --inspect` は Nodeに標準搭載された機能なので、 [こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Local-Debugging) に記載してある方法よりも良いと思われる。
+`node --inspect` は Nodeに標準搭載された機能なので、 [こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Local-Debugging(deprecated)) に記載してある方法よりも良いと思われる。
