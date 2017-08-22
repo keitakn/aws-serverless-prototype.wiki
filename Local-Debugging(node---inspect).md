@@ -12,7 +12,7 @@ node --inspect node_modules/.bin/serverless offline start
 ## chromeのDebuggerToolを開く
 Chromeを開いて、アドレスバーに下記を打ち込めばOK。
 
-`chrome://inspect/127.0.0.1:9229#devices`
+`chrome://inspect`
 
 すると下記のような画面が開くので、 `inspect` のリンクをクリックするとおなじみのDebuggerが起動現れる。
 
