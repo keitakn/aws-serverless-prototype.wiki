@@ -1,3 +1,5 @@
+[こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Local-Debugging) の方法がより簡単で `node-inspector` への依存もなくNodeの標準機能だけで実現出来ているのでオススメです。
+
 ## step1 DynamoDBの起動とMigrationを行う
 
 [こちら](https://github.com/keita-nishimoto/aws-serverless-prototype/wiki/Run-In-Local-Environment) に書いてある方法でdynamoDBを起動させて下さい。
